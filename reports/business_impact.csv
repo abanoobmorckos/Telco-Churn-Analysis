@@ -1,0 +1,4 @@
+group,churned_customers,monthly_revenue_lost,pct_of_all_monthly_revenue,retain_10pct_annual_revenue,retain_20pct_annual_revenue
+All churned customers,1869,139130.85,30.5,166957.02,333914.04
+Month-to-month contract,1655,120847.1,26.5,145016.52,290033.04
+First 12 months (tenure 0-12),1037,68954.25,15.1,82745.1,165490.2
