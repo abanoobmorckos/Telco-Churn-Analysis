@@ -1,0 +1,10 @@
+# Data and trained models (not committed)
+data/
+models/
+*.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
