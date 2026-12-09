@@ -1,0 +1,12 @@
+metric,value
+customers,7043.0
+churned_customers,1869.0
+churn_rate_pct,26.5
+month_to_month_share_of_customers_pct,55.0
+month_to_month_share_of_churners_pct,88.6
+month_to_month_and_tenure_0_12_customers,1994.0
+month_to_month_and_tenure_0_12_churn_rate_pct,51.4
+electronic_check_share_of_churners_pct,57.3
+fiber_without_tech_support_customers,2230.0
+fiber_without_tech_support_churn_rate_pct,49.4
+fiber_with_tech_support_churn_rate_pct,22.6
